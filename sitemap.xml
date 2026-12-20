@@ -2,7 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://highnotecodeworks.com/</loc></url>
 <url><loc>https://highnotecodeworks.com/kotoba/</loc></url>
-<url><loc>https://highnotecodeworks.com/next/</loc></url>
 <url><loc>https://highnotecodeworks.com/privacy/</loc></url>
 <url><loc>https://highnotecodeworks.com/shoken/privacy/</loc></url>
 <url><loc>https://highnotecodeworks.com/shoken/terms/</loc></url>
@@ -10,4 +9,5 @@
 <url><loc>https://highnotecodeworks.com/kotoba/privacy/</loc></url>
 <url><loc>https://highnotecodeworks.com/kotoba/terms/</loc></url>
 <url><loc>https://highnotecodeworks.com/kotoba/support/</loc></url>
+<url><loc>https://highnotecodeworks.com/shoken/</loc></url>
 </urlset>
