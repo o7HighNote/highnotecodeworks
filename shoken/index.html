@@ -3,39 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Shoken · Coming soon · Highnote Code Works</title>
-<meta name="description" content="Shoken is coming soon to iPhone from Highnote Code Works.">
+<title>Shoken · Your symptoms on one page for your doctor</title>
+<meta name="description" content="Shoken turns your symptom check-ins into one clear page for your doctor. A private health journal for iPhone and iPad. Coming soon.">
 <link rel="canonical" href="https://highnotecodeworks.com/shoken/">
 <meta property="og:site_name" content="Highnote Code Works">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Shoken · Coming soon · Highnote Code Works">
-<meta property="og:description" content="Shoken is coming soon to iPhone from Highnote Code Works.">
+<meta property="og:title" content="Shoken · Your symptoms on one page for your doctor">
+<meta property="og:description" content="Shoken turns your symptom check-ins into one clear page for your doctor. A private health journal for iPhone and iPad. Coming soon.">
 <meta property="og:url" content="https://highnotecodeworks.com/shoken/">
-<meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#2B45F5">
+<meta property="og:image" content="https://highnotecodeworks.com/assets/img/shoken-og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0D3B3C">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
 
 </head>
-<body>
+<body class="app-shoken">
 <a class="skip" href="#main">Skip to content</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="mark" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="var(--cobalt)"/><path d="M10 51 C14 51 17 23 32 23 C47 23 50 51 54 51" fill="none" stroke="var(--on-cobalt)" stroke-width="5.6" stroke-linecap="round"/><circle cx="32" cy="21" r="7.4" fill="var(--signal)"/></symbol></defs></svg>
 <header class="top"><div class="wrap">
 <a class="brand" href="/" aria-label="Highnote Code Works, home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Highnote Code Works</span></a>
-<nav aria-label="Main"><a href="/">Studio</a><a href="/kotoba/">Kotoba Sensei</a><button class="tbtn" id="theme" type="button" aria-label="Switch between light and dark theme">Theme</button></nav>
+<nav aria-label="Main"><a href="/">Studio</a><a href="/kotoba/">Kotoba Sensei</a><a href="/shoken/" aria-current="page">Shoken</a><button class="tbtn" id="theme" type="button" aria-label="Switch between light and dark theme">Theme</button></nav>
 </div></header>
 <main id="main">
 
-  <div class="wrap soonhero">
-    <img class="shoken-ico lg" src="/assets/img/shoken-icon.webp" width="112" height="112" alt="Shoken app icon">
-    <span class="pill" style="margin-top:22px;display:inline-block;border:1px solid var(--signal);color:var(--signal);background:transparent">Coming soon</span>
-    <h1 style="margin-top:18px">Shoken</h1>
-    <p class="lede">A calmer way to keep track of how you feel, and to notice what shapes it. Coming soon to iPhone.</p>
-    <p class="lede" style="margin-top:14px">More to share closer to launch. Questions in the meantime: <a href="mailto:support@highnotecodeworks.com">support@highnotecodeworks.com</a>.</p>
-    <p style="margin-top:22px"><a href="/shoken/privacy/">Privacy policy</a> · <a href="/shoken/terms/">Terms of use</a> · <a href="/shoken/support/">Support</a></p>
-    <a class="back" href="/">← Back to the studio</a>
+  <div class="sband">
+    <div class="wrap shero">
+      <div class="copy">
+        <div class="sname"><img src="/assets/img/shoken-icon.webp" width="58" height="58" alt=""><span>Shoken</span></div>
+        <h1>Months of symptoms, on one page your doctor can read</h1>
+        <p class="lede">Shoken is a private health journal. Log how you feel in moments, notice what tends to come with it, and walk in with a clear brief instead of a blank memory.</p>
+        <div class="sstat"><a href="#how">See how it works</a><span>Coming soon to the App Store</span></div>
+      </div>
+      <div class="sdesk">
+        <div class="sheet"><img src="/assets/img/shoken-brief.webp" width="1100" height="1426" alt="A Shoken visit brief titled Read this first. It shows two visit goals, migraine and headache day counts, a severity chart over 90 days, possible triggers and notable entries."></div>
+        <img class="dev" src="/assets/img/shoken-calendar.webp" width="620" height="1278" alt="Shoken's symptom calendar for December, marking symptom days, symptom-free days and days without a log">
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section id="how">
+      <div class="sec-head"><h2>From a hard day to a useful appointment</h2></div>
+      <ol class="steps">
+        <li><div class="cut"><img src="/assets/img/shoken-checkin.webp" width="620" height="1278" loading="lazy" alt="New check-in screen asking How are you feeling?"></div><h3>1. Log it while it's fresh</h3><p>Pick a symptom, rate it from 1 to 5 and save. Add triggers, treatments, blood pressure or a note when you have the energy.</p></li>
+        <li><div class="cut"><img src="/assets/img/shoken-insights.webp" width="620" height="1278" loading="lazy" alt="Insights screen with severity over time and a severity breakdown"></div><h3>2. See what repeats</h3><p>Check-ins become charts of severity, frequency and the triggers you tagged, so you can compare weeks instead of guessing.</p></li>
+        <li><div class="cut"><img src="/assets/img/shoken-today.webp" width="620" height="1278" loading="lazy" alt="Today screen with a daily check-in and a link to prepare a one-page brief"></div><h3>3. Bring the page</h3><p>Choose a condition and dates, add what you want to ask, and share the finished PDF or keep it pinned on your phone.</p></li>
+      </ol>
+    </section>
+
+    <section>
+      <div class="sec-head wide"><h2>What's on the page</h2><p>Appointments are short. The brief puts the parts a doctor tends to ask about first, and adds your full log behind it only if you want it there.</p></div>
+      <div class="reads">
+        <div><div><h3>What you came to talk about</h3><p>Two goals in your own words, at the top, with how many days you actually logged.</p></div><div class="clip"><img src="/assets/img/shoken-brief-goals.webp" width="680" height="232" loading="lazy" alt="Brief heading with two visit goals and 41 of 90 days logged"></div></div>
+        <div><div><h3>The numbers for your condition</h3><p>Migraine days and hours, blood pressure averages or itch ratings. The figures change with what you track.</p></div><div class="clip"><img src="/assets/img/shoken-brief-numbers.webp" width="1026" height="158" loading="lazy" alt="Seven migraine days, seven headache days, 2.2 average migraine hours, zero impact days"></div></div>
+        <div><div><h3>How it went over time</h3><p>One point for each symptom day. Days you didn't log stay blank rather than being counted as good ones.</p></div><div class="clip"><img src="/assets/img/shoken-brief-chart.webp" width="630" height="410" loading="lazy" alt="Dot chart of daily peak symptom severity from October to December"></div></div>
+        <div><div><h3>What you noticed around it</h3><p>The triggers you tagged most, shown as counts. They're observations to discuss, not proven causes.</p></div><div class="clip"><img src="/assets/img/shoken-brief-triggers.webp" width="380" height="138" loading="lazy" alt="Possible triggers: high stress 7 of 11, poor sleep 4 of 11, screen time 4 of 11"></div></div>
+      </div>
+    </section>
+
+    <section class="duo">
+      <div class="sec-head wide"><h2>Every visit, and what came out of it</h2><p>Keep your appointments, questions and follow-ups together. Open an iPhone Duo and your visits sit on one side, with the details on the other.</p></div>
+      <img src="/assets/img/shoken-duo.webp" width="1500" height="1075" loading="lazy" alt="Shoken on an open iPhone Duo with the appointment list on the left and a headache follow-up's questions on the right">
+    </section>
+  </div>
+
+  <div class="sband">
+    <div class="wrap kept">
+      <div><h2>Your journal stays on your device</h2><p>There's no account to make and no Shoken server to send it to. We can't read your entries, because we never receive them. The <a href="/shoken/privacy/">privacy policy</a> is written in plain language.</p></div>
+      <dl>
+        <div><dt>No ads, no tracking</dt><dd>No advertising and no third-party analytics inside the app.</dd></div>
+        <div><dt>Apple Health is optional</dt><dd>Shoken can read sleep, steps, resting heart rate and other readings you choose. It never writes to Apple Health.</dd></div>
+        <div><dt>Backups only you can open</dt><dd>Save an encrypted copy wherever you like, locked with your own passphrase.</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section>
+      <div class="sec-head wide"><h2>Journal for free, go deeper with Pro</h2><p>Track migraines, gut health, eczema, cycle symptoms, high blood pressure or a condition you name yourself.</p></div>
+      <div class="split">
+        <div><h3>Free</h3><ul><li>Unlimited check-ins and tracking spaces</li><li>Your last 7 days of history and calendar</li><li>Appointments, questions and follow-ups</li><li>Daily reminder and Home Screen widgets</li><li>Encrypted backup and restore</li></ul></div>
+        <div class="pro"><h3>Shoken Pro</h3><ul><li>The one-page visit brief, with an optional full log</li><li>Severity, symptom and trigger insights</li><li>Your complete history and treatment timeline</li><li>Apple Health context and imports</li><li>Local air pressure from Apple Weather</li></ul></div>
+      </div>
+      <p class="fine">Shoken Pro is an optional monthly or yearly subscription. Prices will be shown in the app and on the App Store at launch.</p>
+    </section>
+
+    <section>
+      <div class="send"><img src="/assets/img/shoken-icon.webp" width="96" height="96" loading="lazy" alt=""><div><h2>Coming soon to iPhone and iPad</h2><p>Questions before launch? Write to <a href="mailto:support@highnotecodeworks.com">support@highnotecodeworks.com</a>.</p></div></div>
+      <p class="fine">Shoken helps you record and organize observations. It does not diagnose conditions, give treatment advice or monitor emergencies. Talk with your doctor before making medical decisions. Screens show sample data.</p>
+      <div class="legal-row"><a href="/shoken/privacy/">Privacy policy</a><a href="/shoken/terms/">Terms of use</a><a href="/shoken/support/">Support</a><a href="/">All apps</a></div>
+    </section>
   </div>
 </main>
 <footer><div class="wrap">
